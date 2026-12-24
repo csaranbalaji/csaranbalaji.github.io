@@ -140,9 +140,40 @@ h1 .gradient { display: block; }
 .btn.primary { border: 0; color: #fff; background: linear-gradient(110deg, #6a45f5, #5b35d5, #0e7490, #6a45f5); background-size: 300% 100%; animation: shine 8s linear infinite; }
 .btn span { transition: transform .3s; }
 .btn:hover span { transform: translateY(3px); }
-.links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 28px; font-size: .92rem; color: var(--muted); }
-.links a { background: linear-gradient(var(--a2), var(--a2)) left bottom / 0 1px no-repeat; transition: background-size .3s, color .3s; }
-.links a:hover { color: var(--text); background-size: 100% 1px; }
+/* Profile links: brand colour floods in, letters roll, icon spins, arrow flies */
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0 -14px; font-size: .92rem; }
+.links li { animation: chip .6s cubic-bezier(.3, 1.6, .5, 1) .7s backwards; }
+.links li:nth-child(2) { animation-delay: .82s; }
+.links li:nth-child(3) { animation-delay: .94s; }
+@keyframes chip { from { opacity: 0; transform: translateY(18px) scale(.6); } }
+.social {
+  --brand: #24292f; --ink: #fff;
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 14px; border-radius: 999px; color: var(--muted);
+  transition: color .3s, box-shadow .3s, translate .2s ease-out;
+}
+[data-theme="dark"] .social.github { --brand: #f0f0f6; --ink: #15152b; }
+.social.linkedin { --brand: #0a66c2; }
+.social.leetcode { --brand: #ffa116; --ink: #1a1200; }
+.social::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--brand);
+  clip-path: circle(0 at var(--x, 50%) var(--y, 100%));
+  transition: clip-path .5s cubic-bezier(.2, .8, .2, 1);
+}
+.social svg { flex: none; transition: transform .6s cubic-bezier(.3, 1.6, .5, 1); }
+.social .label { display: inline-flex; overflow: hidden; height: 1.5em; line-height: 1.5em; }
+.social .label i { font-style: normal; text-shadow: 0 1.5em currentColor; transition: translate .35s cubic-bezier(.6, 0, .2, 1) calc(var(--i) * 25ms); }
+.social .go { display: inline-block; }
+.social:hover, .social:focus-visible { color: var(--ink); box-shadow: 0 12px 26px -12px var(--brand); }
+.social:hover::before, .social:focus-visible::before { clip-path: circle(150% at var(--x, 50%) var(--y, 100%)); }
+.social:hover svg, .social:focus-visible svg { transform: rotate(360deg) scale(1.2); }
+.social:hover .label i, .social:focus-visible .label i { translate: 0 -1.5em; }
+.social:hover .go, .social:focus-visible .go { animation: fly .6s ease .1s; }
+@keyframes fly {
+  45% { transform: translate(12px, -12px); opacity: 0; }
+  46% { transform: translate(-12px, 12px); opacity: 0; }
+}
 
 .code-card {
   border-radius: var(--radius); border: 1px solid var(--border);
@@ -187,6 +218,14 @@ pre { padding: 22px; font: .84rem/1.9 "JetBrains Mono", monospace; overflow-x: a
 .timeline h3 { font-size: 1.45rem; }
 .timeline h3 small { font: 400 .8rem Inter, sans-serif; color: var(--muted); margin-left: 8px; }
 .role { color: var(--a2); font-weight: 500; }
+/* Company logos. The letter underneath shows if a logo cannot load. */
+.company { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.co-logo {
+  position: relative; flex: none; display: grid; place-items: center; width: 52px; height: 52px;
+  border-radius: 14px; background: #fff; border: 1px solid var(--border); box-shadow: 0 8px 22px -12px rgba(20, 20, 60, .45);
+}
+.co-logo::before { content: attr(data-letter); font: 700 1.05rem "Space Grotesk", system-ui, sans-serif; color: #4527a0; }
+.co-logo img { position: absolute; inset: 0; margin: auto; width: 28px; height: 28px; object-fit: contain; background: #fff; }
 time { font: .8rem "JetBrains Mono", monospace; color: var(--muted); border: 1px solid var(--border); padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
 .timeline article > ul:not(.tags) { margin-top: 16px; color: var(--muted); display: grid; gap: 8px; }
 .timeline article > ul:not(.tags) li { position: relative; padding-left: 22px; }
@@ -240,6 +279,12 @@ footer { text-align: center; padding: 28px; border-top: 1px solid var(--border);
   pre { font-size: .72rem; }
   .timeline { padding-left: 30px; }
   .timeline > li::before { left: -28px; }
+  .links { gap: 2px; margin-left: -10px; }
+  .social { gap: 6px; padding-inline: 10px; }
+  .social .go { display: none; }
+  .company { gap: 12px; }
+  .co-logo { width: 42px; height: 42px; border-radius: 12px; }
+  .co-logo img { width: 24px; height: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

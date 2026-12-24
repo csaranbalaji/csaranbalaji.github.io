@@ -1,42 +1,8 @@
 /*
-  Extra motion layer. Every rule that changes the page is scoped to .motion,
-  which js/motion.js adds only when the visitor has not asked for reduced motion.
+  Extra motion layer for everything below the top section. Every rule that changes
+  the page is scoped to .motion, which js/motion.js adds only when the visitor has
+  not asked for reduced motion.
 */
-
-/* ---------- Live network behind the hero ---------- */
-.net { position: absolute; inset: 0; width: 100%; height: 100%; mask-image: linear-gradient(100deg, rgba(0, 0, 0, .35), #000 65%); }
-
-/* ---------- Name: letters drop in, then a colour wave ---------- */
-.motion h1 .name { display: block; }
-.motion h1 .word { display: inline-block; white-space: nowrap; }
-.motion h1 .ch {
-  display: inline-block; color: var(--a1); transition: translate .25s ease;
-  animation:
-    letter-in .7s cubic-bezier(.2, 1.4, .4, 1) calc(var(--i) * 55ms + .25s) both,
-    wave 6s linear calc(var(--i) * -.22s) infinite;
-}
-.motion h1 .ch:hover { translate: 0 -8px; }
-@keyframes letter-in { from { opacity: 0; transform: translateY(.6em) rotate(10deg) scale(.7); } }
-@keyframes wave { 0%, 100% { color: var(--a1); } 33% { color: var(--a2); } 66% { color: var(--a3); } }
-
-/* ---------- Code card: types itself, light runs round the border ---------- */
-.motion .ln {
-  display: block; width: max-content;
-  animation: type calc(var(--n) * 24ms) steps(var(--n), end) calc(var(--i) * 170ms + .8s) both;
-}
-.motion .ln:last-child::after { content: ""; display: inline-block; width: 8px; height: 1.1em; margin-left: 4px; vertical-align: text-bottom; background: #67e8f9; animation: blink 1s steps(1) infinite; }
-@keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-
-@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
-.motion .code-card { position: relative; }
-.motion .code-card::after {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2px; pointer-events: none;
-  background: conic-gradient(from var(--spin), transparent 0 60%, var(--a1), var(--a2), var(--a3), transparent);
-  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  mask-composite: exclude;
-  animation: spin 5s linear infinite;
-}
-@keyframes spin { to { --spin: 360deg; } }
 
 /* ---------- Section headings ---------- */
 .motion main section h2 { margin-bottom: 28px; }
@@ -67,6 +33,12 @@
 @keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.6); } }
 @keyframes slide-in { from { opacity: 0; transform: translateX(-24px); } }
 
+/* Company logos spin into place, then tip when the card is hovered */
+.motion .timeline .reveal.in .co-logo { animation: logo-in .8s cubic-bezier(.3, 1.6, .5, 1) .25s backwards; }
+.motion .co-logo { transition: rotate .35s cubic-bezier(.3, 1.6, .5, 1), scale .35s cubic-bezier(.3, 1.6, .5, 1); }
+.motion .timeline article:hover .co-logo { rotate: -8deg; scale: 1.1; }
+@keyframes logo-in { from { opacity: 0; transform: rotate(-180deg) scale(.2); } }
+
 .motion .stat::after {
   content: ""; position: absolute; left: 24px; right: 24px; bottom: 0; height: 2px;
   background: linear-gradient(90deg, var(--a1), var(--a2));
@@ -75,7 +47,7 @@
 }
 .motion .stat.in::after { transform: scaleX(1); }
 
-/* ---------- Hover: cards lift, buttons shine ---------- */
+/* ---------- Hover: cards lift, contact buttons shine ---------- */
 .motion .stat, .motion .skills .card, .motion .certs li, .motion .degree {
   transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1), translate .35s ease, box-shadow .35s ease;
 }
@@ -86,14 +58,14 @@
     box-shadow: 0 24px 50px -28px color-mix(in srgb, var(--a1) 70%, transparent);
   }
 }
-.motion .btn { position: relative; overflow: hidden; }
-.motion .btn::after {
+.motion .contact .btn { position: relative; overflow: hidden; }
+.motion .contact .btn::after {
   content: ""; position: absolute; top: 0; bottom: 0; left: -75%; width: 50%; pointer-events: none;
   background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--a1) 35%, transparent), transparent);
   transform: skewX(-20deg);
 }
-.motion .btn.primary::after { background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .4), transparent); }
-.motion .btn:hover::after { left: 130%; transition: left .7s ease; }
+.motion .contact .btn.primary::after { background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .4), transparent); }
+.motion .contact .btn:hover::after { left: 130%; transition: left .7s ease; }
 
 /* ---------- Navigation ---------- */
 .motion .nav { transition: top .3s, padding .3s, box-shadow .3s; }
@@ -131,9 +103,7 @@
 }
 
 @media print {
-  .net, .to-top, .nav-pill, .motion main section h2::after, .motion .code-card::after { display: none; }
+  .to-top, .nav-pill, .motion main section h2::after { display: none; }
   .motion .reveal { transform: none !important; }
-  .motion .ch, .motion .ln, .motion .reveal li { animation: none !important; clip-path: none; }
-  .motion .ch { color: inherit; }
-  .hero-copy { opacity: 1 !important; translate: none !important; }
+  .motion .reveal li { animation: none !important; }
 }
