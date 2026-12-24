@@ -1,0 +1,139 @@
+/*
+  Extra motion layer. Every rule that changes the page is scoped to .motion,
+  which js/motion.js adds only when the visitor has not asked for reduced motion.
+*/
+
+/* ---------- Live network behind the hero ---------- */
+.net { position: absolute; inset: 0; width: 100%; height: 100%; mask-image: linear-gradient(100deg, rgba(0, 0, 0, .35), #000 65%); }
+
+/* ---------- Name: letters drop in, then a colour wave ---------- */
+.motion h1 .name { display: block; }
+.motion h1 .word { display: inline-block; white-space: nowrap; }
+.motion h1 .ch {
+  display: inline-block; color: var(--a1); transition: translate .25s ease;
+  animation:
+    letter-in .7s cubic-bezier(.2, 1.4, .4, 1) calc(var(--i) * 55ms + .25s) both,
+    wave 6s linear calc(var(--i) * -.22s) infinite;
+}
+.motion h1 .ch:hover { translate: 0 -8px; }
+@keyframes letter-in { from { opacity: 0; transform: translateY(.6em) rotate(10deg) scale(.7); } }
+@keyframes wave { 0%, 100% { color: var(--a1); } 33% { color: var(--a2); } 66% { color: var(--a3); } }
+
+/* ---------- Code card: types itself, light runs round the border ---------- */
+.motion .ln {
+  display: block; width: max-content;
+  animation: type calc(var(--n) * 24ms) steps(var(--n), end) calc(var(--i) * 170ms + .8s) both;
+}
+.motion .ln:last-child::after { content: ""; display: inline-block; width: 8px; height: 1.1em; margin-left: 4px; vertical-align: text-bottom; background: #67e8f9; animation: blink 1s steps(1) infinite; }
+@keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.motion .code-card { position: relative; }
+.motion .code-card::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2px; pointer-events: none;
+  background: conic-gradient(from var(--spin), transparent 0 60%, var(--a1), var(--a2), var(--a3), transparent);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: spin 5s linear infinite;
+}
+@keyframes spin { to { --spin: 360deg; } }
+
+/* ---------- Section headings ---------- */
+.motion main section h2 { margin-bottom: 28px; }
+.motion main .contact h2 { margin-bottom: 14px; }
+.motion main section h2::after {
+  content: ""; display: block; width: 72px; height: 3px; margin-top: 14px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--a1), var(--a2), var(--a3));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .9s cubic-bezier(.2, .8, .2, 1) .25s;
+}
+.motion main h2.reveal.in::after, .motion main .reveal.in h2::after { transform: scaleX(1); }
+.motion main .contact h2::after { margin-inline: auto; transform-origin: center; }
+.motion h2.reveal.in > span { display: inline-block; animation: pop .6s cubic-bezier(.3, 1.6, .5, 1) .2s backwards; }
+
+/* ---------- Scroll reveals with more character ---------- */
+/* Sideways slides must fit the page margin, or phones widen the page to make room. */
+.motion { --slide: 20px; }
+@media (min-width: 1280px) { .motion { --slide: 64px; } }
+.motion .timeline > li.reveal:not(.in) { transform: translateX(var(--slide)) scale(.97); }
+.motion .stats .reveal:not(.in) { transform: translateY(48px) scale(.85); }
+.motion .skills .reveal:not(.in) { transform: translateY(48px) rotate(-2deg) scale(.95); }
+.motion .certs .reveal:not(.in) { transform: perspective(700px) rotateX(-65deg) translateY(16px); }
+.motion .about-grid .statement.reveal:not(.in) { transform: translateX(calc(-1 * var(--slide))); }
+.motion .about-grid div.reveal:not(.in) { transform: translateX(var(--slide)); }
+
+.motion .reveal.in .tags li { animation: pop .5s cubic-bezier(.3, 1.6, .5, 1) calc(var(--i) * 55ms + .3s) backwards; }
+.motion .timeline .reveal.in article > ul:not(.tags) li { animation: slide-in .6s ease calc(var(--i) * 120ms + .25s) backwards; }
+@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.6); } }
+@keyframes slide-in { from { opacity: 0; transform: translateX(-24px); } }
+
+.motion .stat::after {
+  content: ""; position: absolute; left: 24px; right: 24px; bottom: 0; height: 2px;
+  background: linear-gradient(90deg, var(--a1), var(--a2));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 1.4s cubic-bezier(.2, .8, .2, 1) .3s;
+}
+.motion .stat.in::after { transform: scaleX(1); }
+
+/* ---------- Hover: cards lift, buttons shine ---------- */
+.motion .stat, .motion .skills .card, .motion .certs li, .motion .degree {
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1), translate .35s ease, box-shadow .35s ease;
+}
+.motion .timeline article { transition: translate .35s ease, box-shadow .35s ease; }
+@media (hover: hover) {
+  .motion .stat:hover, .motion .skills .card:hover, .motion .certs li:hover, .motion .degree:hover, .motion .timeline article:hover {
+    translate: 0 -6px;
+    box-shadow: 0 24px 50px -28px color-mix(in srgb, var(--a1) 70%, transparent);
+  }
+}
+.motion .btn { position: relative; overflow: hidden; }
+.motion .btn::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -75%; width: 50%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, color-mix(in srgb, var(--a1) 35%, transparent), transparent);
+  transform: skewX(-20deg);
+}
+.motion .btn.primary::after { background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .4), transparent); }
+.motion .btn:hover::after { left: 130%; transition: left .7s ease; }
+
+/* ---------- Navigation ---------- */
+.motion .nav { transition: top .3s, padding .3s, box-shadow .3s; }
+.motion .nav.scrolled { top: 8px; padding-block: 6px; box-shadow: 0 14px 40px -18px rgba(0, 0, 0, .55); }
+@media (min-width: 901px) {
+  .motion #menu { position: relative; }
+  .motion #menu a { position: relative; z-index: 1; }
+  .motion #menu a.active, .motion #menu a:hover { background: transparent; }
+  .nav-pill {
+    position: absolute; left: 0; top: 0; height: 100%; width: 0; border-radius: 999px; opacity: 0; pointer-events: none;
+    background: color-mix(in srgb, var(--a1) 22%, transparent);
+    transition: transform .4s cubic-bezier(.3, 1.35, .5, 1), width .4s cubic-bezier(.3, 1.35, .5, 1), opacity .25s;
+  }
+}
+@media (max-width: 900px) { .nav-pill { display: none; } }
+
+/* ---------- Back to top, with scroll progress ring ---------- */
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 48px; height: 48px;
+  border: 0; border-radius: 50%; cursor: pointer; color: var(--text);
+  background: conic-gradient(var(--a1) calc(var(--p, 0) * 360deg), var(--border) 0);
+  opacity: 0; visibility: hidden; translate: 0 24px;
+  transition: opacity .3s, visibility .3s, translate .3s;
+}
+.to-top span { position: absolute; inset: 3px; display: grid; place-items: center; border-radius: 50%; background: var(--bg); font-size: 1.2rem; }
+.to-top.show { opacity: 1; visibility: visible; translate: 0 0; }
+
+/* ---------- Theme switch: new colours sweep out from the button ---------- */
+.theme-swap, .theme-swap * { transition: none !important; }
+.motion::view-transition-old(root), .motion::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+.motion::view-transition-new(root) { animation: theme-wipe .7s ease-in-out; }
+@keyframes theme-wipe {
+  from { clip-path: circle(0 at var(--tx) var(--ty)); }
+  to { clip-path: circle(150% at var(--tx) var(--ty)); }
+}
+
+@media print {
+  .net, .to-top, .nav-pill, .motion main section h2::after, .motion .code-card::after { display: none; }
+  .motion .reveal { transform: none !important; }
+  .motion .ch, .motion .ln, .motion .reveal li { animation: none !important; clip-path: none; }
+  .motion .ch { color: inherit; }
+  .hero-copy { opacity: 1 !important; translate: none !important; }
+}
