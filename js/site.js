@@ -99,6 +99,26 @@
     );
   });
 
+  // Profile links: one element per letter so the label can roll, and remember where
+  // the pointer enters and leaves so the brand colour grows from there.
+  $$('.social').forEach(function (link) {
+    var label = link.querySelector('.label'), text = label.textContent;
+    label.textContent = '';
+    text.split('').forEach(function (ch, i) {
+      var letter = document.createElement('i');
+      letter.textContent = ch;
+      letter.style.setProperty('--i', i);
+      label.appendChild(letter);
+    });
+    function aim(e) {
+      var r = link.getBoundingClientRect();
+      link.style.setProperty('--x', (e.clientX - r.left) + 'px');
+      link.style.setProperty('--y', (e.clientY - r.top) + 'px');
+    }
+    link.addEventListener('pointerenter', aim);
+    link.addEventListener('pointerleave', aim);
+  });
+
   // Typewriter
   if (!still) {
     var words = ['event-driven systems', 'resilient APIs', 'scalable microservices', 'engineering teams'];
