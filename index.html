@@ -1,923 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="LY67s7CcZ2362ovnb2QdNBBsLfgq5D9f1AVvGO7UM90" />
-<title>Saran Balaji</title>
-<meta name="author" content="Saran Balaji C">
-
-<!-- Favicons
-    ================================================== -->
-<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72.png">
-<link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114.png">
-<link rel="shortcut icon" href="favicon.ico?" type="image/x-icon">
-<!-- Bootstrap -->
-<link rel="stylesheet" type="text/css"  href="css/bootstrap.css">
-<link rel="stylesheet" type="text/css" href="fonts/font-awesome/css/font-awesome.css">
-
-<!-- Stylesheet
-    ================================================== -->
-<link rel="stylesheet" type="text/css"  href="css/style.css">
-<link rel="stylesheet" type="text/css"  href="css/tools.css">
-<link rel="stylesheet" type="text/css" href="css/prettyPhoto.css">
-<link href='http://fonts.googleapis.com/css?family=Lato:400,700,900,300' rel='stylesheet' type='text/css'>
-<link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700,800,600,300' rel='stylesheet' type='text/css'>
-<style>
-	.hov:hover{
-		cursor: pointer;
-		}
-	@keyframes pulse_animation {
-		0% { transform: scale(1); }
-		30% { transform: scale(1); }
-		40% { transform: scale(1.08); }
-		50% { transform: scale(1); }
-		60% { transform: scale(1); }
-		70% { transform: scale(1.05); }
-		80% { transform: scale(1); }
-		100% { transform: scale(1); }
-	}
-	.pulse {
-		animation-name: pulse_animation;
-		animation-duration: 5000ms;
-		transform-origin:70% 70%;
-		animation-iteration-count: infinite;
-		animation-timing-function: linear;
-	}
-</style>
-<script type="text/javascript" src="js/modernizr.custom.js"></script>
-
-<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-<!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="LY67s7CcZ2362ovnb2QdNBBsLfgq5D9f1AVvGO7UM90">
+  <title>Saran Balaji — Principal Software Engineer, Backend &amp; Distributed Systems</title>
+  <meta name="author" content="Saran Balaji C">
+  <meta name="description" content="Saran Balaji C, Principal Software Engineer at Oracle. Previously Microsoft, NoBroker, Zoho and Amazon. Event-driven and distributed backend systems.">
+  <meta property="og:title" content="Saran Balaji — Principal Software Engineer, Backend &amp; Distributed Systems">
+  <meta property="og:description" content="Backend and distributed systems engineer. Oracle, previously Microsoft, NoBroker, Zoho, Amazon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://csaranbalaji.github.io/">
+  <link rel="canonical" href="https://csaranbalaji.github.io/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Saran Balaji C","jobTitle":"Principal Software Engineer","worksFor":{"@type":"Organization","name":"Oracle"},"url":"https://csaranbalaji.github.io/","sameAs":["https://github.com/csaranbalaji","https://www.linkedin.com/in/csaranbalaji","https://leetcode.com/csaranbalaji"]}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c5cff'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3ESB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // Set theme before first paint to avoid a flash.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
 </head>
-<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-
-<!-- Header -->
-<header id="header">
-  <div class="intro">
-    <div class="container">
-      <div class="row">
-        <div class="intro-text">
-          <h1>Hello, I'm <span class="name">Saran Balaji</span></h1>
-          <p>Full Stack Developer, Zoho</p>
-          <a href="#about" class="btn btn-default btn-lg page-scroll">Learn More</a> </div>
-      </div>
-    </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <span class="grid"></span><span class="spot"></span>
   </div>
-</header>
-<!-- Navigation -->
-<div id="nav">
-  <nav class="navbar navbar-custom">
-    <div class="container">
-      <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse"> <i class="fa fa-bars"></i> </button>
-        <a id="bubble" class="navbar-brand page-scroll" href="#page-top">Saran Balaji</a> </div>
 
-      <!-- Collect the nav links, forms, and other content for toggling -->
-      <div class="collapse navbar-collapse navbar-right navbar-main-collapse">
-        <ul class="nav navbar-nav">
-          <!-- Hidden li included to remove active class from about link when scrolled up past about section -->
-          <li class="hidden"> <a href="#page-top"></a> </li>
-          <li> <a class="page-scroll" href="#about">About</a> </li>
-          <li> <a class="page-scroll" href="#skills">Skills</a> </li>
-          <li> <a class="page-scroll" href="#portfolio">Portfolio</a> </li>
-          <li> <a class="page-scroll" href="#resume">Experience</a> </li>
-          <li> <a class="page-scroll" href="#contact">Contact</a> </li>
+  <header class="nav">
+    <a class="logo" href="#top">saran<span>.</span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="pill"><i></i> Principal Software Engineer @ Oracle</p>
+        <h1>Hi, I'm <span class="gradient">Saran Balaji</span></h1>
+        <p class="typed">I build <span id="typed">event-driven systems</span><b aria-hidden="true"></b></p>
+        <p class="lead">Backend engineer with <span id="experience-years">8</span>+ years of experience, including an event-driven system handling 20K requests per second at Microsoft.</p>
+        <div class="cta">
+          <a class="btn primary magnetic" href="https://docs.google.com/document/d/18GLTOA_TvvtjaxCqK-8ZauWGF1oMHvQapttso9VPcfg/export?format=pdf">Download resume <span>↓</span></a>
+          <a class="btn magnetic" href="#contact">Get in touch</a>
+        </div>
+        <ul class="links">
+          <li><a href="https://github.com/csaranbalaji" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/csaranbalaji" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://leetcode.com/csaranbalaji" target="_blank" rel="noopener">LeetCode ↗</a></li>
         </ul>
       </div>
-    </div>
-  </nav>
-</div>
-<!-- About Section -->
-<div id="about">
-  <div class="container">
-    <div class="section-title text-center center">
-      <h2>About Me</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <div class="col-md-12 text-center"><img src="img/about.jpg" class="img-responsive"></div>
-      <div class="col-md-8 col-md-offset-2">
-        <div class="about-text" style="color:black">
-					<!--p id="bubble"></p-->
-          <p>My ardent love for Computer Science pushed me to pursue it as a bachelor's degree. In due course of building projects, I found where my happiness was. I loved creating and bringing ideas to life. This is the rush that I seek to get as a developer. The numerous contests I've won and my streak on Hackerrank are a testimony to the excitement that coding brings to me. This is what got me into the tech giant, Amazon. I have been working for 8 months now as an SAE intern. Amazon has played a huge role in moulding me from a developer to a true professional.</p>
-          <p>Back in college, I've published a paper in an international journal and I've worked on three other projects. I've attended over 15+ workshops in a bid to explore the different domains in CS. Apart from learning extensively, I also love to help others code. That's how I became the CTO of iCode, an entrepreneurial venture in my campus, where apart from carrying out my duties as the CTO, I also taught Python to over 20 students.</p>
-          <p>I do believe that there are miles to go and this journey of reinvention and pursuing my passion is possible only at a place that has the same values as mine. I am looking for opportunities as a developer in such a company.</p>
-          <p class="text-center"><a class="btn btn-primary" href="https://docs.google.com/document/d/18GLTOA_TvvtjaxCqK-8ZauWGF1oMHvQapttso9VPcfg/export?format=pdf"><i class="fa fa-download"></i> Download Resume</a></p>
+
+      <div class="code-card tilt" aria-hidden="true">
+        <div class="code-bar"><i></i><i></i><i></i><span>Engineer.cs</span></div>
+<pre><code><span class="k">var</span> saran = <span class="k">new</span> <span class="t">Engineer</span>
+{
+    Role      = <span class="s">"Principal SWE"</span>,
+    Company   = <span class="s">"Oracle"</span>,
+    Languages = [<span class="s">"Java"</span>, <span class="s">"C#"</span>, <span class="s">"C++"</span>],
+    Loves     = [<span class="s">"Distributed systems"</span>,
+                 <span class="s">"Mentoring"</span>],
+};
+
+<span class="k">await</span> saran.<span class="f">BuildAsync</span>(resilient: <span class="k">true</span>);</code></pre>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Highlights">
+      <div class="stat card reveal"><strong><span data-count="20">20</span>K</strong><p>requests per second handled by an event-driven system I architected</p></div>
+      <div class="stat card reveal"><strong>&lt;<span data-count="100">100</span>ms</strong><p>median (P50) response time on resilient APIs</p></div>
+      <div class="stat card reveal"><strong><span data-count="60">60</span>%</strong><p>performance gain from optimizing slow database queries</p></div>
+      <div class="stat card reveal"><strong><span data-count="4">4</span></strong><p>engineers mentored at Microsoft</p></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="reveal"><span>01</span> About me</h2>
+      <div class="about-grid">
+        <p class="statement reveal">Systems that <span class="gradient">scale</span>. Teams that <span class="gradient">grow</span>.</p>
+        <div class="reveal">
+          <p>I'm a software engineer who enjoys turning ideas into systems that hold up under real load. My recent work centres on event-driven architecture, microservices and API resilience.</p>
+          <p>At Microsoft I architected a real-time system behind family safety features and owned two critical microservices. Before that I led a three-engineer legal services pod at NoBroker, and helped design CommandCenter in Zoho CRM.</p>
+          <p>I care about the people side too: mentoring engineers, setting code review standards and sharing what I learn. It started in college, where I was CTO of a campus EdTech startup and taught Python to 20+ students.</p>
         </div>
       </div>
-    </div>
-  </div>
-</div>
-<!-- Skills Section -->
-<div id="skills" class="text-center">
-  <div class="container">
-    <div class="section-title center">
-      <h2>A self-rating of my favourite programming languages</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <!--div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="95"> <span class="percent">95</span> </span>
-        <h4>HTML5</h4>
-      </div>
-      <div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="85"> <span class="percent">85</span> </span>
-        <h4>CSS3</h4>
-      </div>
-      <div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="80"> <span class="percent">80</span> </span>
-        <h4>jQuery</h4>
-      </div-->
-      <div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="80"> <span class="percent">80</span> </span>
-        <h4>Python</h4>
-      </div>
-      <div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="70"> <span class="percent">70</span> </span>
-        <h4>Php</h4>
-      </div>
-      <div class="col-md-4 col-sm-6 skill"> <span class="chart" data-percent="65"> <span class="percent">65</span> </span>
-        <h4>Java</h4>
-      </div>
-    </div>
-  </div>
-</div>
-<!-- Portfolio Section -->
-<div id="portfolio">
-  <div class="container">
-    <div class="section-title text-center center">
-      <h2>Portfolio</h2>
-      <hr>
-    </div>
-    <div class="categories">
-      <ul class="cat">
-        <li>
-          <ol class="type">
-            <li><a href="#" data-filter="*" class="active">All</a></li>
-            <li><a href="#" data-filter=".web">Projects</a></li>
-            <!--li><a href="#" data-filter=".app">Achievements</a></li-->
-            <li><a href="#" data-filter=".branding">Certifications</a></li>
-            <li><a href="#" data-filter=".app">Publications</a></li>
-          </ol>
+    </section>
+
+    <section id="experience">
+      <h2 class="reveal"><span>02</span> Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>Oracle</h3><p class="role">Principal Software Engineer</p></div><time>Nov 2025 – Present</time></header>
+          </article>
         </li>
-      </ul>
-      <div class="clearfix"></div>
-    </div>
-    <div class="row">
-      <div class="portfolio-items">
-        <div class="col-sm-6 col-md-3 col-lg-3 web">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="http://adhvay-141317.appspot.com/">
-              <div class="hover-text">
-                <h4>Adhvay</h4>
-                <small>Cloud Based WebApp</small> </div>
-              <img src="img/portfolio/doctor.png" class="img-responsive" alt="Adhvay"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 branding">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="https://drive.google.com/open?id=0B0K4eMRhq6Sqb1FXckpIWlBDSTA" target="_blank">
-              <div class="hover-text">
-                <h4>Machine Learning</h4>
-                <small>Nptel</small> </div>
-              <img src="img/portfolio/robot.png" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 web">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="https://github.com/SigmaVEC/PayRollManager" target="_blank">
-              <div class="hover-text">
-                <h4>Payroll Manager</h4>
-                <small>WebApp using C# Backend</small> </div>
-              <img src="img/portfolio/payroll.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 branding">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="https://drive.google.com/open?id=0B0gn2je8qlLbVGhhWmNzdHdEdHc" target="_blank">
-              <div class="hover-text">
-                <h4>Big Data Analytics</h4>
-                <small>Direct Study <br> Velammal Engineering College</small> </div>
-              <img src="img/portfolio/bigdata.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 web">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="http://rentcalc.netau.net" target="_blank">
-              <div class="hover-text">
-                <h4>Rent Calc</h4>
-                <small>WebApp using PHP Backend</small> </div>
-              <img src="img/portfolio/05-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 web">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="http://campaignmanagement.netai.net" target="_blank">
-              <div class="hover-text">
-                <h4>Campaign Management System</h4>
-                <small>PHP CodeIgniter WebApp with MaterializeCSS</small></div>
-              <img src="img/portfolio/06-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 app">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a target="_blank" href="https://www.idosi.org/mejsr/mejsr24(10)16/39.pdf" target="_blank">
-              <div class="hover-text">
-                <h4>Adhvay – Electronic Medical Record Maintenance System</h4>
-                <small>Middle-East Journal of Scientific Research 2016.</small></div>
-              <img src="http://www.newdestinyva.org/wp-content/uploads/2016/02/ruth-400x400.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <!--div class="col-sm-6 col-md-3 col-lg-3 branding app">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/07-large.jpg" title="Project description" rel="prettyPhoto">
-              <div class="hover-text">
-                <h4>Project Title</h4>
-                <small>App Development, Branding</small> </div>
-              <img src="img/portfolio/07-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 web">
-          <div class="portfolio-item">
-            <div class="hover-bg"> <a href="img/portfolio/08-large.jpg" title="Project description" rel="prettyPhoto">
-              <div class="hover-text">
-                <h4>Project Title</h4>
-                <small>Web Design</small> </div>
-              <img src="img/portfolio/08-small.jpg" class="img-responsive" alt="Project Title"> </a> </div>
-          </div>
-        </div-->
-      </div>
-    </div>
-  </div>
-</div>
-<!-- ToolKit Section -->
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>Microsoft</h3><p class="role">Software Development Engineer II</p></div><time>Jun 2022 – Oct 2025</time></header>
+            <ul>
+              <li>Architected a real-time event-driven system for family safety features (subscription sharing, screen time, rewards) handling 20K requests per second with Azure Service Bus and Storage Queues, while owning 2 critical microservices.</li>
+              <li>Built resilient APIs with circuit breakers and retry patterns, achieving &lt;100ms P50 response times.</li>
+              <li>Mentored 4 engineers and set code review standards.</li>
+              <li>Ran 10+ brown bag sessions, engaging 50+ engineers across the org.</li>
+            </ul>
+            <ul class="tags"><li>C#</li><li>C++</li><li>Redis</li><li>Storage Queues</li><li>Cosmos DB</li><li>Azure AI</li><li>Azure DevOps</li><li>Docker</li><li>Geneva</li></ul>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>NoBroker</h3><p class="role">Senior Software Engineer</p></div><time>Jul 2021 – Jun 2022</time></header>
+            <ul>
+              <li>Built legal services including Tenant Verification and Rental Agreements.</li>
+              <li>Led the legal services pod of 3 engineers and 1 product manager.</li>
+              <li>Improved service performance by 60% by optimizing slow queries.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Elasticsearch</li><li>Redis</li><li>Kafka</li><li>MySQL</li><li>Jenkins</li><li>Docker</li></ul>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>Zoho Corp</h3><p class="role">Software Development Engineer</p></div><time>May 2018 – Jul 2021</time></header>
+            <ul>
+              <li>Built CommandCenter, which lets users integrate other applications, create customer journeys and monitor them.</li>
+              <li>Contributed to the high-level and low-level system design of CommandCenter in Zoho CRM.</li>
+              <li>Moved the feature into a microservice and developed a standalone product with other CRM services such as workflows and triggers.</li>
+              <li>Built and maintained loosely coupled components reused by other Zoho products.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>Spring</li><li>EmberJS</li><li>Redis</li><li>Kafka</li><li>Postgres</li></ul>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>Amazon</h3><p class="role">Application Engineer Intern</p></div><time>Sep 2017 – May 2018</time></header>
+            <ul>
+              <li>Built a tool that pulls automation coverage from TestRail into Elasticsearch for reports, saving 2 hours a week for every review meeting.</li>
+              <li>Developed a pipeline stability metrics tool for Digital Book Store, Kindle.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>EC2</li><li>S3</li><li>Elasticsearch</li><li>Kibana</li><li>TestNG</li></ul>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card">
+            <header><div><h3>iCode <small>EdTech campus startup</small></h3><p class="role">Chief Technical Officer</p></div><time>Sep 2016 – Feb 2018</time></header>
+            <ul>
+              <li>Built a web app to enable the startup's digital transition.</li>
+              <li>Taught Python to 20+ students over 3 months with content I designed.</li>
+              <li>Hired an intern after multiple rounds of technical interviews, and coached them.</li>
+            </ul>
+          </article>
+        </li>
+      </ol>
+    </section>
 
-<div class="text-center center">
-  <h2>Web Toolkit</h2>
-  <hr>
-  <div class="about-text">
-     <center><p>I use the following technologies and applications as part of my development.</p></center>
-  </div>
-</div>
-    <ul class="technologies">
-      <!--li>
-        <span class="icon-technologies-os"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>OS</h3>
-                        <p class="tech">Comfortable working in either OS.</p>
-                      </span>
-        </div>
-      </li-->
-      <li>
-        <span class="icon-technologies-html5"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>HTML5</h3>
-                        <p>Standards-compliant, semantic markup</p>
-                        <p><a class="link" href="http://html5please.com/" target="_blank">html5please.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-css3"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>CSS3</h3>
-                        <p>Latest evolution of the Cascading Style Sheets language</p>
-                        <p><a class="link" href="http://www.css3.info/" target="_blank">css3.info</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-javascript"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Javascript</h3>
-                        <p>High-level, dynamic, untyped, and interpreted run-time language.</p>
-                        <p><a class="link" href="http://javascript.com" target="_blank">javascript.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-jquery"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>jQuery</h3>
-                        <p>Fast, small, and feature-rich JavaScript library.</p>
-                        <p><a class="link" href="http://jquery.com" target="_blank">jquery.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-ios"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>iOS</h3>
-                        <p>A mobile operating system created and developed by Apple Inc.</p>
-                        <p><a class="link" href="http://www.apple.com/in/ios/" target="_blank">apple.com/ios/</a></p>
-                        </span>
-        </div>
-      </li>
-      <!--li>
-        <span class="icon-technologies-browsers"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Cross Browser Compatability</h3>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-responsive"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Responsive Web Design</h3>
-                        </span>
-        </div>
-      </li-->
-      <li>
-        <span class="icon-technologies-git"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Git</h3>
-                        <p>Version Control System</p>
-                        <p><a class="link" href="http://git-scm.com" target="_blank">git-scm.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-github"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>GitHub</h3>
-                        <p>The world’s largest community of developers and their projects.</p>
-                        <p><a class="link" href="https://github.com/" target="_blank">github.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-bitbucket"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Bitbucket</h3>
-                        <p>The Git solution for professional teams</p>
-                        <p><a class="link" href="http://bitbucket.org/" target="_blank">bitbucket.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-gcp"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Google Cloud Platform</h3>
-                        <p>Build and host applications and websites</p>
-                        <p><a class="link" href="https://cloud.google.com/" target="_blank">cloud.google.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-aws"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>AWS</h3>
-                        <p>Amazon Web Services provides on-demand cloud computing platforms.</p>
-                        <p><a class="link" href="http://aws.amazon.com/" target="_blank">aws.amazon.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-codeigniter"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>CodeIgniter</h3>
-                        <p>A lightweight MVC web application framework</p>
-                        <p><a class="link" href="https://codeigniter.com/" target="_blank">codeigniter.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-materializecss"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Materialize</h3>
-                        <p>A responsive front-end framework</p>
-                        <p><a class="link" href="http://materializecss.com/" target="_blank">materializecss.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-font"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Font Awesome</h3>
-                        <p>The iconic font and CSS framework</p>
-                        <p><a class="link" href="http://fontawesome.io/" target="_blank">fontawesome.io</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-bootstrap"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Bootstrap</h3>
-                        <p>Worlds most popular responsive framework</p>
-                        <p><a class="link" href="http://getbootstrap.com/" target="_blank">getbootstrap.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-docker"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Docker</h3>
-                        <p>Deployment of applications inside software containers.</p>
-                        <p><a class="link" href="https://www.docker.com/" target="_blank">docker.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-mongodb"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>MongoDB</h3>
-                        <p>An open-source cross-platform NoSQL database</p>
-                        <p><a class="link" href="https://www.mongodb.com/" target="_blank">mongodb.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-elastic"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Elastic Search</h3>
-                        <p>It provides a distributed engine with a schema-free JSON documents.</p>
-                        <p><a class="link" href="https://www.elastic.co/" target="_blank">elastic.co</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-redis"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Redis</h3>
-                        <p>An in-memory data structure store, used as a database and cache.</p>
-                        <p><a class="link" href="https://redis.io/" target="_blank">redis.io</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-geany"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Geany</h3>
-                        <p>A text editor using the GTK+ toolkit which provide a fast IDE</p>
-                        <p><a class="link" href="https://www.geany.org/" target="_blank">geany.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-eclipse"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Eclipse</h3>
-                        <p>An integrated development environment used in computer programming.</p>
-                        <p><a class="link" href="https://www.eclipse.org/" target="_blank">eclipse.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-xcode"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Xcode</h3>
-                        <p>An integrated development environment for macOS.</p>
-                        <p><a class="link" href="https://developer.apple.com/xcode/" target="_blank">apple.com/xcode</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-python"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Python</h3>
-                        <p>Lets you work quickly and integrate systems more effectively.</p>
-                        <p><a class="link" href="https://www.python.org/" target="_blank">python.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-mysql"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>MySQL</h3>
-                        <p>Worlds most popular open source database</p>
-                        <p><a class="link" href="http://www.mysql.com/" target="_blank">mysql.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-apache"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Apache</h3>
-                        <p>Open source HTTP server</p>
-                        <p><a class="link" href="https://httpd.apache.org/" target="_blank">apache.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-ant"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Apache Ant</h3>
-                        <p>A tool for automating software build processes</p>
-                        <p><a class="link" href="https://ant.apache.org/" target="_blank">ant.apache.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-django"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Django</h3>
-                        <p>Build better Web apps more quickly with less code.</p>
-                        <p><a class="link" href="https://www.djangoproject.com/" target="_blank">djangoproject.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-kibana"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Kibana</h3>
-                        <p>Kibana is an open source data visualization plugin for Elasticsearch.</p>
-                        <p><a class="link" href="https://www.elastic.co/products/kibana" target="_blank">elastic.co/kibana</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-ipython"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>IPython</h3>
-                        <p>IPython provides a rich architecture for interactive computing.</p>
-                        <p><a class="link" href="https://ipython.org/" target="_blank">ipython.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-scipy"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>SciPy</h3>
-                        <p>An open-source Python library used for scientific and technical computing.</p>
-                        <p><a class="link" href="https://scipy.org/" target="_blank">scipy.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-tensorflow"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>TensorFlow</h3>
-                        <p>An open-source library for dataflow programming.</p>
-                        <p><a class="link" href="https://tensorflow.org/" target="_blank">tensorflow.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-jupyter"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Jupyter</h3>
-                        <p>Create and share documents that contain live code, visualizations and explanatory text.</p>
-                        <p><a class="link" href="https://jupyter.org/" target="_blank">jupyter.org</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-quip"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Quip</h3>
-                        <p>Quip is a collaborative productivity software suite.</p>
-                        <p><a class="link" href="https://www.quip.com/" target="_blank">quip.com</a></p>
-                        </span>
-        </div>
-      </li>
-      <li>
-        <span class="icon-technologies-jira"></span>
-        <div class="technologies-text">
-          <span>
-                        <h3>Jira</h3>
-                        <p>Jira is a proprietary issue tracking product, developed by Atlassian.</p>
-                        <p><a class="link" href="https://www.atlassian.com/Jira" target="_blank">atlassian.com/Jira</a></p>
-                        </span>
-        </div>
-      </li>
-    </ul>
-<br>
-<!-- Achievements Section -->
-<div id="achievements" class="text-center">
-  <div class="container">
-    <div class="section-title center">
-      <h2>Some Stats</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <div class="col-md-3 col-sm-3 wow fadeInDown" data-wow-delay="200ms">
-        <div class="achievement-box"> <span class="count">2</span>
-          <h4>Happy Clients</h4>
-        </div>
+    <section id="skills">
+      <h2 class="reveal"><span>03</span> Skills</h2>
+      <div class="skills">
+        <div class="card reveal wide"><h3>Languages</h3><ul class="tags"><li>Java</li><li>C#</li><li>C++</li><li>Python</li></ul></div>
+        <div class="card reveal wide"><h3>Distributed systems</h3><ul class="tags"><li>Microservices</li><li>Event-driven design</li><li>Kafka</li><li>Azure Service Bus</li><li>Circuit breakers</li><li>System design</li></ul></div>
+        <div class="card reveal"><h3>Data</h3><ul class="tags"><li>Redis</li><li>Cosmos DB</li><li>MySQL</li><li>Postgres</li><li>Elasticsearch</li></ul></div>
+        <div class="card reveal"><h3>Cloud &amp; DevOps</h3><ul class="tags"><li>Azure</li><li>AWS</li><li>Docker</li><li>Jenkins</li><li>Azure DevOps</li></ul></div>
+        <div class="card reveal"><h3>Frameworks</h3><ul class="tags"><li>Spring Boot</li><li>EmberJS</li><li>Flask</li></ul></div>
       </div>
-      <div class="col-md-3 col-sm-3 wow fadeInDown" data-wow-delay="400ms">
-        <div class="achievement-box"> <span class="count">2700</span>
-          <h4>Hours of Work</h4>
-        </div>
-      </div>
-      <div class="col-md-3 col-sm-3 wow fadeInDown" data-wow-delay="600ms">
-        <div class="achievement-box"> <span class="count">8</span>
-          <h4>Awards Won</h4>
-        </div>
-      </div>
-      <div class="col-md-3 col-sm-3 wow fadeInDown" data-wow-delay="800ms">
-        <div class="achievement-box"> <span class="count">2</span>
-          <h4>Years of Experience</h4>
-        </div>
-      </div>
-    </div>
-  </div><br>
-</div>
-<!-- Resume Section -->
-<div id="resume" class="text-center">
-  <div class="container">
-    <div class="section-title center">
-      <h2>Experience</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <div class="col-lg-12">
-        <ul class="timeline">
-          <li>
-            <div class="timeline-image">
-              <h4>Jul 2018 <br>
-                - <br>
-                Present </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>Zoho</h4>
-                <h4 class="subheading">Full Stack Developer</h4>
-              </div>
-              <div class="timeline-body">
-                <p>Zoho CRM</p>
-              </div>
-            </div>
-          </li>
-          <li class="timeline-inverted">
-            <div class="timeline-image">
-              <h4>Sep 2017<br>
-                - <br>
-                May 2018 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>Amazon India</h4>
-                <h4 class="subheading">Application Engineer</h4>
-              </div>
-              <div class="timeline-body">
-                <p>Developing tools for Digital Book Store and acting as Sprint master for tools team. I am Responsible for conducting standups for the tools team.</p>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="timeline-image">
-              <h4>Jan 2017 <br>
-                - <br>
-                Feb 2018 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>iCode</h4>
-                <h4 class="subheading">Chief Technical Officer</h4>
-              </div>
-              <div class="timeline-body">
-                <p>I am responsible for maintaining all technical aspects of the Company, such as managing the website, GIthub accounts and responsible for conducting internships.</p>
-              </div>
-            </div>
-          </li>
-          <li class="timeline-inverted">
-            <div class="timeline-image">
-              <h4>Oct 2016 <br>
-                - <br>
-                Sep 2017 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>Glosys Technologies</h4>
-                <h4 class="subheading">Web Developer & Machine Learning Researcher</h4>
-              </div>
-              <div class="timeline-body">
-                <p>As an Intern I lernt to use Frameworks such as CodeIgniter, MaterializeCSS, Bootstrap, Jquery, Font Awesome and technologies such as Cloud, DevOps, Virtualization.</p>
-              </div>
-            </div>
-          </li>
-          <!--li>
-            <div class="timeline-image">
-              <h4>Dec 2009 <br>
-                - <br>
-                May 2011 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>Creative Agency</h4>
-                <h4 class="subheading">UX Designer</h4>
-              </div>
-              <div class="timeline-body">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diamcommodo nibh ante facilisis.</p>
-              </div>
-            </div>
-          </li-->
+    </section>
+
+    <section id="education">
+      <h2 class="reveal"><span>04</span> Education &amp; certifications</h2>
+      <div class="education">
+        <article class="card reveal degree">
+          <time>2014 – 2018</time>
+          <h3>B.E. Computer Science &amp; Engineering</h3>
+          <p>Anna University · GPA 8.0 / 10</p>
+        </article>
+        <ul class="certs">
+          <li class="card reveal"><b>Azure AI Fundamentals</b><span>AI-900 · Microsoft</span></li>
+          <li class="card reveal"><b>GitHub Copilot</b><span>GH-300 · GitHub</span></li>
+          <li class="card reveal"><b>Machine Learning</b><span>NPTEL · IIT Kharagpur</span></li>
         </ul>
       </div>
-    </div>
-  </div>
-  <div class="container">
-    <div class="section-title center">
-      <h2>Education</h2>
-      <hr>
-    </div>
-    <div class="row">
-      <div class="col-lg-12">
-        <ul class="timeline">
+      <p class="earlier reveal">Earlier work: Adhvay, a health records app (Flask, Google Cloud Datastore), with a <a href="https://www.idosi.org/mejsr/mejsr24(10)16/39.pdf" target="_blank" rel="noopener">published paper</a> (2016); and <a href="https://github.com/SigmaVEC/PayRollManager" target="_blank" rel="noopener">Payroll Manager</a> (C#).</p>
+    </section>
 
-          <!-- Education Section-->
-
-          <li>
-            <div class="timeline-image">
-              <h4>2014 <br>
-                - <br>
-                2018 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>Velammal Engineering College,<br> Anna University</h4>
-                <h4 class="subheading">BE Computer Science And Engineering</h4>
-              </div>
-              <div class="timeline-body">
-                <p>8.07 CGPA</p>
-              </div>
-            </div>
-          </li>
-          <li class="timeline-inverted">
-            <div class="timeline-image">
-              <h4>2012 <br>
-                - <br>
-                2014 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>KRM - Perambur</h4>
-                <h4 class="subheading">HSC - TN Board</h4>
-              </div>
-              <div class="timeline-body">
-                <p>93.5 %</p>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="timeline-image">
-              <h4>2011 <br>
-                - <br>
-                2012 </h4>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>KRM - Perambur</h4>
-                <h4 class="subheading">SSLC - TN Board</h4>
-              </div>
-              <div class="timeline-body">
-                <p class="text-muted">87 %</p>
-              </div>
-            </div>
-          </li>
-        </ul>
+    <section id="contact" class="contact reveal">
+      <h2>Let's build something <span class="gradient">great</span></h2>
+      <p>Have a question or an idea? My inbox is open.</p>
+      <div class="cta">
+        <a class="btn primary magnetic" href="mailto:csaranbalaji@gmail.com">csaranbalaji@gmail.com</a>
+        <button class="btn magnetic" type="button" id="copy" data-copy="csaranbalaji@gmail.com">Copy email</button>
       </div>
-    </div>
-  </div>
-	<div class="container">
-		<div class="section-title center">
-		  <h2>Contributions</h2>
-		  <hr>
-		</div>
-		<div style="padding-top:20px;" class ='calendar'> </div>
-	</div>
-</div>
+      <p><a href="tel:+919445681035">+91 94456 81035</a></p>
+    </section>
+  </main>
 
-<!-- Contact Section -->
-<div id="contact" class="text-center">
-  <div class="container">
-    <div class="section-title center">
-      <h2>Contact</h2>
-      <hr>
-    </div>
-    <div class="col-md-8 col-md-offset-2">
-      <div class="col-md-4"> <i onclick="window.open('https://goo.gl/maps/9aZu4U75yNE2');" class="fa fa-map-marker fa-2x hov"></i>
-        <p>1, Appulinga Vathiar St,<br>
-          Perambur, Chennai 11</p>
-      </div>
-      <div class="col-md-4"> <i onclick="window.open('mailto:csaranbalaji@gmail.com','emailWindow')" class="fa fa-envelope-o fa-2x hov"></i>
-        <p>csaranbalaji@gmail.com</p>
-      </div>
-      <div class="col-md-4"> <i class="fa fa-phone fa-2x"></i>
-        <p> +91 9445681035</p>
-      </div>
-      <div class="clearfix"></div>
-    </div>
-    <div class="col-md-8 col-md-offset-2">
-
-      <div class="social">
-        <ul>
-          <li><a href="https://www.github.com/csaranbalaji" target="_blank"><i class="fa fa-github"></i></a></li>
-          •<li><a href="https://www.linkedin.com/in/csaranbalaji" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-          •<li><a href="https://www.quora.com/profile/Saran-Balaji" target="_blank"><i class="fa fa-quora"></i></a></li>
-          •<li><a href="https://www.facebook.com/csaranbalaji" target="_blank"><i class="fa fa-facebook"></i></a></li>
-          •<li><a href="https://www.twitter.com/csaranbalaji" target="_blank"><i class="fa fa-twitter"></i></a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-<div id="footer">
-  <div class="container text-center">
-    <div class="fnav">
-      <p><i class="fa fa-copyright" aria-hidden="true"></i> 2017 Saran Balaji.</p>
-    </div>
-  </div>
-</div>
-
-<!-- Added for Safari -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/fetch/0.10.1/fetch.min.js"></script>
-
-
-<!-- Prepare a container for your calendar. -->
-<script
-  src="https://cdn.rawgit.com/IonicaBizau/github-calendar/gh-pages/dist/github-calendar.min.js"
-></script>
-
-<!-- Include the theme -->
-<link
-  rel="stylesheet"
-  href="https://cdn.rawgit.com/IonicaBizau/github-calendar/gh-pages/dist/github-calendar.css"
-/>
-
-
-<script type="text/javascript" src="js/jquery.min.js"></script>
-<script type="text/javascript" src="js/jquery.1.11.1.js"></script>
-<script type="text/javascript" src="js/bootstrap.js"></script>
-<script type="text/javascript" src="js/SmoothScroll.js"></script>
-<script type="text/javascript" src="js/easypiechart.js"></script>
-<script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>
-<script type="text/javascript" src="js/jquery.isotope.js"></script>
-<script type="text/javascript" src="js/jquery.counterup.js"></script>
-<script type="text/javascript" src="js/waypoints.js"></script>
-<script type="text/javascript" src="js/jqBootstrapValidation.js"></script>
-<script type="text/javascript" src="js/contact_me.js"></script>
-<script type="text/javascript" src="js/main.js"></script>
-<script type="text/javascript" src="js/jquerybubble.js"></script>
-<script>
-    GitHubCalendar(".calendar", "csaranbalaji");
-		$(document).ready(function () {
-	    var $element = $('#bubble');
-	    var phrases = [
-					'Full Stack Developer',
-					'Saran Balaji',
-	    ];
-	    var index = -1;
-	    (function loopAnimation() {
-	        index = (index + 1) % phrases.length;
-	        bubbleText({
-	            element: $element,
-	            newText: phrases[index],
-	            letterSpeed: 70,
-	            callback: function () {
-	                setTimeout(loopAnimation, 2000);
-	            },
-	        });
-	    })();
-	});
-
-	/*Google Analytics*/
-
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-105356856-1', 'auto');
-  ga('send', 'pageview');
-</script>
+  <footer>© <span id="year">2026</span> Saran Balaji C</footer>
+  <script src="js/site.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
