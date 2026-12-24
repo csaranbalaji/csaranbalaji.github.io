@@ -102,16 +102,13 @@
   // Typewriter
   if (!still) {
     var words = ['event-driven systems', 'resilient APIs', 'scalable microservices', 'engineering teams'];
-    var out = $('#typed'), w = 0, n = words[0].length, del = true, changes = 0;
+    var out = $('#typed'), w = 0, n = words[0].length, del = true;
     (function type() {
       n += del ? -1 : 1;
       out.textContent = words[w].slice(0, n);
       var wait = del ? 35 : 75;
-      if (del && n === 0) { del = false; w = (w + 1) % words.length; changes++; wait = 300; }
-      else if (!del && n === words[w].length) {
-        if (changes === words.length) return;
-        del = true; wait = 1800;
-      }
+      if (del && n === 0) { del = false; w = (w + 1) % words.length; wait = 300; }
+      else if (!del && n === words[w].length) { del = true; wait = 1800; }
       setTimeout(type, wait);
     })();
   }
